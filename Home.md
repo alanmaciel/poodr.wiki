@@ -1,5 +1,6 @@
-Welcome to the poodr wiki!
+# POODR
 
+## Notes:
 * Object-Oriented Design
 * Designing Classes with a Single Responsibility
 * Managing Dependencies
