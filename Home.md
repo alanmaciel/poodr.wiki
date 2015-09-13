@@ -49,15 +49,16 @@ Applications that are easy to change consist of classes that are easy to reuse. 
 
 Pretend that the class is sentient and to interrogate it, rephrase everyone of its methods as a question, if the question seems perfectly reasonable you are on solid ground.
 
-Another way is to know if a class has a single responsibility is trying to describe it in one sentence. A class should do the smallest possible useful thing, that thing ought to be simple to describe. If you use the word "and" the class likely has more than one responsibility, if you use the word "or" the class has more than one responsibility and they aren't very related (this is knopn as _**Cohesion**_).
+Another way is to know if a class has a single responsibility is trying to describe it in one sentence. A class should do the smallest possible useful thing, that thing ought to be simple to describe. If you use the word "and" the class likely has more than one responsibility, if you use the word "or" the class has more than one responsibility and they aren't very related (this is known as _**Cohesion**_).
 
-#### Single Responsibility Principle 
+#### Single Responsibility Principle (SRP)
 _"A class has responsibilities that fulfill its purpose"_
 
 SRP does'n require that a class do only one very narrow thing or that it change for only a single nitpicky reason.
 
 SRP requires a class be cohesive, that everything the class does be highly related to its purpose.
 
+#### Determining When to Make Design Decisions
 
 
 
