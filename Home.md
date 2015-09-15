@@ -95,10 +95,10 @@ You should hide data from yourself. Doing so protects the code from being affect
 
 #### Hide Data Structures
 
-## Enforce Single Responsibility Everywhere
-### Extract Extra Responsibilities from Methods
+### Enforce Single Responsibility Everywhere
+#### Extract Extra Responsibilities from Methods
 
-### Methods that have a single responsibility confer the following benefits:
+#### Methods that have a single responsibility confer the following benefits:
 
 * Expose previously hidden qualities
 * Avoid the need for comments
@@ -110,9 +110,10 @@ You should hide data from yourself. Doing so protects the code from being affect
 
 The path to changeable and maintainable object-oriented software begins with classes that have a single responsibility. Classes that do one thing isolate that thing from the rest of your application. This isolation allows change without consequence and reuse without duplication.
 
-***
 
-* 3. Managing Dependencies
+## 3. Managing Dependencies
+
+***
 * 4. Creating Flexible Interfaces
 * 5. Reducing Costs with Duck Typing
 * 6. Acquiring Behavior Through Inheritance
