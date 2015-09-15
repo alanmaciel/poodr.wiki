@@ -82,6 +82,33 @@ Behavior is captured in methods and invoked by sending messages. When you create
 
 In addition to behavior, objects often contain data. Data is held in an instance variable and can be anything from a simple string or a complex hash. Data can be accessed in one of two ways; you can refer directly to the instance variable or you can wrap the instance variable in an accessor method.
 
+#### Hide Instance Variables
+Always wrap instance variables in accessor methods instead of directly referring to variables.
+Ruby provides _attr_reader_ as an easy way to create the encapsulating methods. Now the method you define is the only place in the code that understands what your instance variable means. The instance variable becomes the result of a message send. Implementing this method changes from data(referenced all over) to behavior(which is defined once).
+
+If the instance variable is referenced 10 times and it suddenly needs to change, you will need many changes. If it is wrapped in a method you can change what the variable means implementing your own version of the method.
+
+Because it’s possible to wrap every instance variable in a method and to therefore treat any variable as if it’s just another object, the distinction between data and a regular object begins to disappear. While it’s sometimes expedient to think of parts of your application as behavior-less data, most things are better thought of as plain old objects.
+
+You should hide data from yourself. Doing so protects the code from being affected by unexpected changes. Data very often has behavior that you don’t yet know about. Send messages to access variables, even if you think of them as data.
+
+
+#### Hide Data Structures
+
+## Enforce Single Responsibility Everywhere
+### Extract Extra Responsibilities from Methods
+
+### Methods that have a single responsibility confer the following benefits:
+
+* Expose previously hidden qualities
+* Avoid the need for comments
+* Encourage reuse
+* Small methods are easy to move to another class
+
+
+### Isolate Extra Responsibilities in Classes
+
+The path to changeable and maintainable object-oriented software begins with classes that have a single responsibility. Classes that do one thing isolate that thing from the rest of your application. This isolation allows change without consequence and reuse without duplication.
 
 ***
 
